@@ -23,7 +23,7 @@ for(en=st;en<N;en++){
 for(i=st;i<=en;i++){
   if(A[i]>mx){
     mx=A[i];
-
+ // we dont use cout here into if conditions, cuz if we do then mx wont able to update
   }
 }
 cout<<mx<<" ";
@@ -38,3 +38,5 @@ cout<<endl;
 
  return 0;
 }
+
+// link:https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/L
